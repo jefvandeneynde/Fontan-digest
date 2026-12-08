@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T15:33:50Z",
-  "query_window_start": "2026-10-08",
-  "query_window_end": "2026-12-07",
-  "count": 1630,
+  "generated_at": "2026-12-08T21:58:29Z",
+  "query_window_start": "2026-10-09",
+  "query_window_end": "2026-12-08",
+  "count": 1634,
   "articles": [
     {
       "id": "pmid-42964749",
@@ -97,7 +97,58 @@
       "publisher_url": "https://doi.org/10.5409/wjcp.119970",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13720585/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
+    },
+    {
+      "id": "pmid-43147248",
+      "source": "PubMed",
+      "pmid": "43147248",
+      "pmcid": "",
+      "doi": "10.1007/s00247-026-06835-4",
+      "pii": "10.1007/s00247-026-06835-4",
+      "title": "Pediatric cardiothoracic computed tomography in heterotaxy with complex cardiac defects.",
+      "abstract": "Heterotaxy is a complex congenital syndrome characterized by abnormal left-right lateralization of thoraco-abdominal organs, often presenting with discordant organ situs (disharmonious patterns) and a high prevalence of complex cardiac defects. Given the variable anatomy and poor prognosis associated with functional single-ventricle physiology, comprehensive anatomical delineation is vital for surgical planning and longitudinal management. This pictorial essay illustrates the pre- and post-procedural pediatric cardiothoracic computed tomography imaging spectrum of heterotaxy with complex cardiac defects using sequential segmental analysis. Practical guidelines are provided for radiation-dose optimization, structured reporting, and tailored contrast injection protocols designed to overcome mixing artifacts and complex post-surgical hemodynamics (e.g., in Kawashima or Fontan circulation). Given the important clinical role of pediatric cardiothoracic computed tomography in heterotaxy with complex cardiac defects, pediatric radiologists, cardiologists, and surgeons should be familiar with imaging findings across treatment stages to optimize surgical and interventional management in these patients.",
+      "authors": [
+        "Abdul Latiff H",
+        "Goo HW"
+      ],
+      "journal": "Pediatric radiology",
+      "journal_abbrev": "Pediatr Radiol",
+      "published": "2026-12-07",
+      "year": 2026,
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "article_type": "Review",
+      "topics": [
+        "hemodynamics",
+        "catheter-surgery",
+        "lymphatic",
+        "risk-outcomes",
+        "pediatric"
+      ],
+      "topic_labels": [
+        "Hemodynamics & Fontan failure",
+        "Catheter & surgical interventions",
+        "Lymphatic complications",
+        "Risk stratification & outcomes",
+        "Pediatric & transition"
+      ],
+      "research_links": [],
+      "research_teaser": "Relevant to the broader Fontan evidence base; no direct match to a prespecified SAFER-Fontan mechanistic axis was identified automatically.",
+      "research_detail": "This paper concerns the Fontan circulation but did not trigger a direct automated match to the current SAFER-Fontan research axes. It may still be useful for background, clinical context, surveillance or hypothesis generation.",
+      "relevance_score": 22,
+      "high_priority": false,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43147248/",
+      "publisher_url": "https://doi.org/10.1007/s00247-026-06835-4",
+      "full_text_url": "",
+      "has_full_text": false,
+      "retrieved_at": "2026-12-08T21:57:32Z",
+      "source_coverage": [
+        "Europe PMC",
+        "PubMed"
+      ]
     },
     {
       "id": "pmid-43143635",
@@ -141,7 +192,7 @@
       "publisher_url": "https://doi.org/10.1093/europace/euag353",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -222,7 +273,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111817",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -269,7 +320,7 @@
       "publisher_url": "https://doi.org/10.1093/europace/euag347",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -401,7 +452,7 @@
       "publisher_url": "https://doi.org/10.1177/21501351261503913",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -499,7 +550,7 @@
       "publisher_url": "https://doi.org/10.1007/s00246-026-04590-9",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -573,7 +624,7 @@
       "publisher_url": "https://doi.org/10.1007/s00246-026-04571-y",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -923,7 +974,7 @@
       "publisher_url": "https://doi.org/10.1007/s00261-026-05898-z",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -1033,7 +1084,7 @@
       "publisher_url": "https://doi.org/10.1007/s11886-026-02461-6",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -1296,7 +1347,7 @@
       "publisher_url": "https://doi.org/10.1017/S1047951126125001",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -1388,7 +1439,7 @@
       "publisher_url": "https://doi.org/10.1017/S1047951126124974",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -1456,7 +1507,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jjcc.2026.11.012",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -1527,7 +1578,7 @@
       "publisher_url": "https://doi.org/10.1093/ehjacc/zuag147",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -1581,7 +1632,7 @@
       "publisher_url": "https://doi.org/10.1017/S1047951126124366",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -1688,7 +1739,7 @@
       "publisher_url": "https://doi.org/10.1016/j.athoracsur.2026.11.002",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -1840,7 +1891,112 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111360",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13825623/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
+      "source_coverage": [
+        "Europe PMC",
+        "PubMed"
+      ]
+    },
+    {
+      "id": "pmid-43151232",
+      "source": "PubMed",
+      "pmid": "43151232",
+      "pmcid": "PMC13841829",
+      "doi": "10.3389/fcvm.2026.2027854",
+      "pii": "",
+      "title": "Functional profiles in paediatric Fontan circulation: a data-driven cluster analysis.",
+      "abstract": "Background: Functional limitation after Fontan palliation may reflect interactions among cardiac, pulmonary, haemodynamic, and systemic factors rather than ventricular systolic function alone. We aimed to identify clinical phenotypes based on cardiac and exercise performance and to characterize their multidomain features. Methods: In this prospective, single-centre study, 48 children and adolescents with Fontan circulation underwent cardiac magnetic resonance imaging, cardiopulmonary exercise testing, lung-function testing, and biomarker assessment. Unsupervised K-means clustering was performed using systemic ventricular ejection fraction, global circumferential strain magnitude, peak oxygen uptake z-score, and oxygen uptake efficiency slope z-score. Variables not included in the clustering model were compared between the resulting phenotypes in exploratory analyses. Results: Participants had a median age of 13 years (40% female). Clustering identified a High Performance phenotype (n = 21) and a Challenged phenotype (n = 27). Beyond the cluster-defining variables, the Challenged phenotype had higher pre-Fontan mean pulmonary artery pressure (p = 0.04) and ventricular end-diastolic pressure (p = 0.01). Confirmed restrictive lung function was present in 47% of patients with complete data in the Challenged phenotype and in none of the High Performance phenotype (p = 0.01). GDF-15 concentrations were also higher in the Challenged group (p = 0.01). Conventional ventricular volumes, Fontan flow characteristics, surgical history, rhythm, physical activity, sleep, and demographic characteristics were broadly comparable. Conclusions: Cardiac and exercise variables identified two functional phenotypes with distinct pulmonary, historical haemodynamic, and biomarker profiles. These findings support a multidomain understanding of Fontan functional limitation and require external and longitudinal validation.",
+      "authors": [
+        "Callegari A",
+        "Ofenheimer A",
+        "Moeller A",
+        "Gemperle C",
+        "Kellenberger C",
+        "Burkhardt BEU",
+        "Valsangiacomo Buechel ER"
+      ],
+      "journal": "Frontiers in cardiovascular medicine",
+      "journal_abbrev": "Front Cardiovasc Med",
+      "published": "2026-11-23",
+      "year": 2026,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Original research",
+      "topics": [
+        "hemodynamics",
+        "diastolic",
+        "exercise",
+        "catheter-surgery",
+        "cmr",
+        "fibrosis",
+        "echocardiography",
+        "lymphatic",
+        "pediatric",
+        "methods"
+      ],
+      "topic_labels": [
+        "Hemodynamics & Fontan failure",
+        "Diastolic function & EDPVR",
+        "Exercise physiology & CPET",
+        "Catheter & surgical interventions",
+        "CMR & flow imaging",
+        "Fibrosis & fibroblast activation",
+        "Echocardiography & strain",
+        "Lymphatic complications",
+        "Pediatric & transition",
+        "Methods, reference ranges & measurement"
+      ],
+      "research_links": [
+        {
+          "id": "exercise",
+          "label": "Exercise physiology",
+          "priority": 6,
+          "score": 18,
+          "matched_terms": [
+            "exercise",
+            "cardiopulmonary exercise",
+            "peak oxygen",
+            "oxygen uptake"
+          ],
+          "teaser": "Directly relevant to SAFER-Fontan's rest-versus-exercise framework and its detailed CPET characterization of circulatory reserve.",
+          "detail": "SAFER-Fontan deliberately measures hemodynamics at rest and peak exercise and performs detailed CPET phenotyping. Literature on peak VO2, ventilatory efficiency, exercise pressure responses or impaired circulatory reserve can therefore inform both mechanistic interpretation and the clinical significance of treatment-associated changes."
+        },
+        {
+          "id": "imaging-validation",
+          "label": "Imaging & measurement validation",
+          "priority": 4,
+          "score": 12,
+          "matched_terms": [
+            "cardiac magnetic resonance",
+            "strain",
+            "validation"
+          ],
+          "teaser": "Relevant to the trial's multimodality validation work, where invasive/minimally invasive hemodynamics are compared with CMR and echocardiographic measures.",
+          "detail": "SAFER-Fontan deliberately pairs invasive and minimally invasive pressure measurements with CMR, echocardiography and other non-invasive markers. Methodological papers on imaging, reproducibility or validation can therefore influence acquisition choices, endpoint robustness and the eventual translation of gold-standard research measurements into routine clinical follow-up."
+        },
+        {
+          "id": "biomarkers",
+          "label": "Biomarkers & neurohormonal activation",
+          "priority": 4,
+          "score": 8,
+          "matched_terms": [
+            "biomarker",
+            "gdf-15"
+          ],
+          "teaser": "Links to SAFER-Fontan's circulating biomarker programme spanning congestion, RAAS activation and collagen turnover.",
+          "detail": "The trial includes biomarkers of congestion, neurohormonal activation and fibrosis, including NT-proBNP, CA125, renin/angiotensin/aldosterone and collagen-turnover markers. Biomarker papers can help identify mechanistic mediators, response phenotypes and potentially simpler surrogates for more invasive or imaging-based measurements."
+        }
+      ],
+      "research_teaser": "Directly relevant to SAFER-Fontan's rest-versus-exercise framework and its detailed CPET characterization of circulatory reserve.",
+      "research_detail": "SAFER-Fontan deliberately measures hemodynamics at rest and peak exercise and performs detailed CPET phenotyping. Literature on peak VO2, ventilatory efficiency, exercise pressure responses or impaired circulatory reserve can therefore inform both mechanistic interpretation and the clinical significance of treatment-associated changes.\n\nSAFER-Fontan deliberately pairs invasive and minimally invasive pressure measurements with CMR, echocardiography and other non-invasive markers. Methodological papers on imaging, reproducibility or validation can therefore influence acquisition choices, endpoint robustness and the eventual translation of gold-standard research measurements into routine clinical follow-up.",
+      "relevance_score": 117,
+      "high_priority": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43151232/",
+      "publisher_url": "https://doi.org/10.3389/fcvm.2026.2027854",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13841829/",
+      "has_full_text": true,
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -2033,7 +2189,7 @@
       "publisher_url": "https://doi.org/10.1016/j.radcr.2026.10.057",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13815363/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -2300,7 +2456,7 @@
       "publisher_url": "https://doi.org/10.3390/ijms272210490",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13803178/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -2491,7 +2647,7 @@
       "publisher_url": "https://doi.org/10.3389/fped.2026.1987336",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830168/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -2759,7 +2915,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111252",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -2911,7 +3067,7 @@
       "publisher_url": "https://doi.org/10.1161/CIRCINTERVENTIONS.126.017083",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -2992,7 +3148,7 @@
       "publisher_url": "https://doi.org/10.1002/ccd.71014",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -3059,7 +3215,7 @@
       "publisher_url": "https://doi.org/10.1177/21501351261491186",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -3150,7 +3306,7 @@
       "publisher_url": "https://doi.org/10.1253/circj.CJ-26-0698",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -3226,7 +3382,7 @@
       "publisher_url": "https://doi.org/10.5543/tkda.2026.33670",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -3381,7 +3537,7 @@
       "publisher_url": "https://doi.org/10.1111/hepr.70241",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -3463,7 +3619,7 @@
       "publisher_url": "https://doi.org/10.1093/ehjcr/ytag851",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13797248/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -3551,7 +3707,7 @@
       "publisher_url": "https://doi.org/10.3390/diagnostics16223806",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13804592/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -3681,7 +3837,7 @@
       "publisher_url": "https://doi.org/10.1007/s00246-026-04556-x",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -3806,7 +3962,7 @@
       "publisher_url": "https://doi.org/10.1016/j.athoracsur.2026.10.036",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -3889,7 +4045,7 @@
       "publisher_url": "https://doi.org/10.3389/fcvm.2026.2000991",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13812355/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -4033,7 +4189,7 @@
       "publisher_url": "https://doi.org/10.1016/j.athoracsur.2026.10.043",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -4122,7 +4278,7 @@
       "publisher_url": "https://doi.org/10.1007/s00246-026-04512-9",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -4204,7 +4360,7 @@
       "publisher_url": "https://doi.org/10.1007/s00330-026-13048-8",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -4388,7 +4544,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111115",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -4446,7 +4602,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111217",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -4549,7 +4705,7 @@
       "publisher_url": "https://doi.org/10.1016/j.ijcchd.2026.100725",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13835348/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -4641,7 +4797,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110614",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779441/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -4738,7 +4894,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110749",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13778880/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -4816,7 +4972,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110837",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779125/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -4914,7 +5070,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110757",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13778879/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -4997,7 +5153,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111010",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779113/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -5090,7 +5246,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110342",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779450/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -5170,7 +5326,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110656",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779456/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -5233,7 +5389,7 @@
       "publisher_url": "https://doi.org/10.1007/s00246-026-04550-3",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -5312,7 +5468,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110763",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13778883/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -5382,7 +5538,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110523",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779444/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -5465,7 +5621,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110216",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779462/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -5537,7 +5693,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110858",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779128/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -5622,7 +5778,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110215",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779463/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -5701,7 +5857,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110755",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779129/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -5783,7 +5939,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110658",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779126/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -5852,7 +6008,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111150",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779130/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -5926,7 +6082,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110202",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779439/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -5995,7 +6151,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110657",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779121/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -6060,7 +6216,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110651",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13778885/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -6127,7 +6283,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110836",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779124/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -6201,7 +6357,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110569",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779465/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -6266,7 +6422,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.109519",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779464/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -6330,7 +6486,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110450",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779442/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -6393,7 +6549,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110669",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779122/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -6461,7 +6617,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110847",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779131/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -6524,7 +6680,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110190",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779449/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -6575,7 +6731,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110630",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779452/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -6632,7 +6788,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110403",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779460/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -6697,7 +6853,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110529",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779455/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -6763,7 +6919,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110633",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779448/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -6813,7 +6969,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110667",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779451/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -6868,7 +7024,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.109930",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13778887/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -6930,7 +7086,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110734",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13778877/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -6977,7 +7133,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110189",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779454/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -7028,7 +7184,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.109998",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779459/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -7077,7 +7233,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111012",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779119/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -7124,7 +7280,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110884",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779115/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -7170,7 +7326,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110527",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779458/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -7217,7 +7373,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110997",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779123/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -7263,7 +7419,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111088",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779112/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -7300,7 +7456,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111148",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779114/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -7339,7 +7495,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.109884",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779446/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -7434,7 +7590,7 @@
       "publisher_url": "https://doi.org/10.1016/j.ijcchd.2026.100727",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13834714/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -7494,7 +7650,7 @@
       "publisher_url": "https://doi.org/10.1093/icvts/ivag299",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -7561,7 +7717,7 @@
       "publisher_url": "https://doi.org/10.1007/s12194-026-01162-7",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -7639,7 +7795,7 @@
       "publisher_url": "https://doi.org/10.1016/j.athoracsur.2026.10.026",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -7769,7 +7925,7 @@
       "publisher_url": "https://doi.org/10.1007/s10439-026-04413-1",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -7812,7 +7968,7 @@
       "publisher_url": "https://doi.org/10.1016/j.athoracsur.2026.10.024",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -7907,7 +8063,7 @@
       "publisher_url": "https://doi.org/10.3390/children13111533",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13801274/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -7982,7 +8138,7 @@
       "publisher_url": "https://doi.org/10.1053/j.jvca.2026.10.055",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -8052,7 +8208,7 @@
       "publisher_url": "https://doi.org/10.3390/jcdd13110568",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13804291/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -8213,7 +8369,7 @@
       "publisher_url": "https://doi.org/10.1007/s00246-026-04544-1",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -8299,7 +8455,7 @@
       "publisher_url": "https://doi.org/10.1016/j.healun.2025.12.020",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -8391,7 +8547,7 @@
       "publisher_url": "https://doi.org/10.3389/fcvm.2026.1965722",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13774370/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -11103,7 +11259,7 @@
       "publisher_url": "https://doi.org/10.1007/s00246-026-04527-2",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -11650,7 +11806,7 @@
       "publisher_url": "https://doi.org/10.1093/ejcts/ezag236",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -13909,7 +14065,7 @@
       "publisher_url": "https://doi.org/10.4103/jcecho.jcecho_40_26",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13819597/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "pmid-42983660",
@@ -13961,7 +14117,7 @@
       "publisher_url": "https://doi.org/10.1186/s10020-026-01686-z",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13737843/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "pmid-42960863",
@@ -14033,7 +14189,7 @@
       "publisher_url": "https://doi.org/10.1093/icvts/ivag293",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -14129,7 +14285,7 @@
       "publisher_url": "https://doi.org/10.1007/s00247-026-06824-7",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -14202,7 +14358,7 @@
       "publisher_url": "https://doi.org/10.3389/fcvm.2026.1877717",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13755838/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -14258,7 +14414,7 @@
       "publisher_url": "https://doi.org/10.1007/s00246-026-04514-7",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -14300,7 +14456,7 @@
       "publisher_url": "https://doi.org/10.1093/ehjqcco/qcag158",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -14483,7 +14639,7 @@
       "publisher_url": "https://doi.org/10.3325/cmj.2026.67.355",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13794105/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "doi-10.47972/vjcts.v57i.1911",
@@ -14752,7 +14908,7 @@
       "publisher_url": "https://doi.org/10.1007/s00246-026-04532-5",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "pmid-43028383",
@@ -14844,7 +15000,7 @@
       "publisher_url": "https://doi.org/10.3390/diagnostics16213512",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13761829/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -15017,7 +15173,7 @@
       "publisher_url": "https://doi.org/10.3389/frtra.2026.1999444",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13748961/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "doi-10.1093/eurheartj/ehag785.2486",
@@ -15839,7 +15995,7 @@
       "publisher_url": "https://doi.org/10.4103/heartviews.heartviews_8_26",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13781254/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -15894,7 +16050,7 @@
       "publisher_url": "https://doi.org/10.1016/j.healun.2026.10.014",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -16037,6 +16193,98 @@
       "retrieved_at": "2026-10-25T14:26:30Z"
     },
     {
+      "id": "pmid-42909430",
+      "source": "PubMed",
+      "pmid": "42909430",
+      "pmcid": "",
+      "doi": "10.1016/j.jchf.2026.103433",
+      "pii": "S2213-1779(26)00539-1",
+      "title": "Assessment and Reversibility of Hepatic Abnormalities in Heart Failure: Liver in Heart Failure.",
+      "abstract": "Hepatic abnormalities in non-Fontan heart failure result from congestive hepatopathy and hypoperfusion-related ischemic injury, compounded by neurohormonal activation and systemic inflammation. Assessment of liver disease severity is challenging because standard liver biochemistries, serum fibrosis markers, severity score models, elastography, and imaging modalities have limited diagnostic accuracy in congestive hepatopathy, and hepatic fibrosis is often heterogeneous on histology in this population. Management focuses on optimization of cardiac function through medical therapy or mechanical circulatory support. Although liver biochemical abnormalities frequently improve with restoration of cardiac function, histologic reversibility is variable and not consistently observed. In patients with advanced heart failure needing heart transplantation, histologic cirrhosis and/or fibrosis accompanied by portal hypertension may merit consideration of combined heart-liver transplantation, but correlation between fibrosis and clinical outcomes varies. There remains an unmet need for tests that can reliably assess liver disease severity and predict liver outcomes in non-Fontan congestive hepatopathy.",
+      "authors": [
+        "Sack JS",
+        "Khan MS",
+        "Te HS"
+      ],
+      "journal": "JACC. Heart failure",
+      "journal_abbrev": "JACC Heart Fail",
+      "published": "2026-10-23",
+      "year": 2026,
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "article_type": "Review",
+      "topics": [
+        "pharmacotherapy",
+        "catheter-surgery",
+        "transplant",
+        "fibrosis",
+        "fald",
+        "risk-outcomes"
+      ],
+      "topic_labels": [
+        "Pharmacotherapy",
+        "Catheter & surgical interventions",
+        "Transplant & advanced failure",
+        "Fibrosis & fibroblast activation",
+        "Fontan-associated liver disease",
+        "Risk stratification & outcomes"
+      ],
+      "research_links": [
+        {
+          "id": "fald",
+          "label": "Fontan-associated liver disease",
+          "priority": 5,
+          "score": 15,
+          "matched_terms": [
+            "liver",
+            "hepatic",
+            "cirrhosis",
+            "portal hypertension",
+            "elastography"
+          ],
+          "teaser": "Relevant to the extracardiac component of SAFER-Fontan, which tracks hepatic function and liver stiffness and studies heart-liver fibrotic coupling.",
+          "detail": "SAFER-Fontan includes hepatic phenotyping with MELD-XI and liver elastography, while its fibrosis work also examines organ-specific fibrotic activity. FALD literature is therefore useful for linking systemic venous congestion and low-flow physiology to end-organ disease and for evaluating whether hemodynamic improvement could translate into hepatic benefit."
+        },
+        {
+          "id": "fibrosis",
+          "label": "Myocardial fibrosis & FAPI-PET",
+          "priority": 6,
+          "score": 6,
+          "matched_terms": [
+            "fibrosis"
+          ],
+          "teaser": "Relevant to SAFER-Fontan's fibrosis programme combining CMR tissue characterization, collagen-turnover biomarkers and FAPI-PET in a substudy.",
+          "detail": "SAFER-Fontan investigates myocardial fibrosis using native T1, extracellular volume and LGE, alongside circulating collagen-turnover markers and FAPI-PET in a selected substudy. Papers on active fibroblast biology, diffuse fibrosis, replacement scar or fibrosis biomarkers can directly inform mechanistic hypotheses and interpretation of treatment-related remodeling."
+        },
+        {
+          "id": "clinical-outcomes",
+          "label": "Clinical worsening & patient-reported outcomes",
+          "priority": 4,
+          "score": 4,
+          "matched_terms": [
+            "transplant"
+          ],
+          "teaser": "Helps connect mechanistic changes in SAFER-Fontan to outcomes that matter clinically: worsening events, symptoms, function and quality of life.",
+          "detail": "SAFER-Fontan includes clinical worsening events and patient-reported outcomes alongside deep physiological phenotyping. Outcome studies are therefore useful for deciding which mechanistic changes are likely to be clinically meaningful and for placing trial participants within the broader risk spectrum of adults with a Fontan circulation."
+        }
+      ],
+      "research_teaser": "Relevant to the extracardiac component of SAFER-Fontan, which tracks hepatic function and liver stiffness and studies heart-liver fibrotic coupling.",
+      "research_detail": "SAFER-Fontan includes hepatic phenotyping with MELD-XI and liver elastography, while its fibrosis work also examines organ-specific fibrotic activity. FALD literature is therefore useful for linking systemic venous congestion and low-flow physiology to end-organ disease and for evaluating whether hemodynamic improvement could translate into hepatic benefit.\n\nSAFER-Fontan investigates myocardial fibrosis using native T1, extracellular volume and LGE, alongside circulating collagen-turnover markers and FAPI-PET in a selected substudy. Papers on active fibroblast biology, diffuse fibrosis, replacement scar or fibrosis biomarkers can directly inform mechanistic hypotheses and interpretation of treatment-related remodeling.",
+      "relevance_score": 85,
+      "high_priority": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42909430/",
+      "publisher_url": "https://doi.org/10.1016/j.jchf.2026.103433",
+      "full_text_url": "",
+      "has_full_text": false,
+      "retrieved_at": "2026-12-08T21:57:32Z",
+      "source_coverage": [
+        "Europe PMC",
+        "PubMed"
+      ]
+    },
+    {
       "id": "pmid-42918493",
       "source": "PubMed",
       "pmid": "42918493",
@@ -16115,7 +16363,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jpeds.2026.115379",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -16208,7 +16456,7 @@
       "publisher_url": "https://doi.org/10.1007/s00261-026-05835-0",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -16519,99 +16767,7 @@
       "publisher_url": "https://doi.org/10.7759/cureus.118383",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13690063/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
-      "source_coverage": [
-        "Europe PMC",
-        "PubMed"
-      ]
-    },
-    {
-      "id": "pmid-42909430",
-      "source": "PubMed",
-      "pmid": "42909430",
-      "pmcid": "",
-      "doi": "10.1016/j.jchf.2026.103433",
-      "pii": "S2213-1779(26)00539-1",
-      "title": "Assessment and Reversibility of Hepatic Abnormalities in Heart Failure: Liver in Heart Failure.",
-      "abstract": "Hepatic abnormalities in non-Fontan heart failure result from congestive hepatopathy and hypoperfusion-related ischemic injury, compounded by neurohormonal activation and systemic inflammation. Assessment of liver disease severity is challenging because standard liver biochemistries, serum fibrosis markers, severity score models, elastography, and imaging modalities have limited diagnostic accuracy in congestive hepatopathy, and hepatic fibrosis is often heterogeneous on histology in this population. Management focuses on optimization of cardiac function through medical therapy or mechanical circulatory support. Although liver biochemical abnormalities frequently improve with restoration of cardiac function, histologic reversibility is variable and not consistently observed. In patients with advanced heart failure needing heart transplantation, histologic cirrhosis and/or fibrosis accompanied by portal hypertension may merit consideration of combined heart-liver transplantation, but correlation between fibrosis and clinical outcomes varies. There remains an unmet need for tests that can reliably assess liver disease severity and predict liver outcomes in non-Fontan congestive hepatopathy.",
-      "authors": [
-        "Sack JS",
-        "Khan MS",
-        "Te HS"
-      ],
-      "journal": "JACC. Heart failure",
-      "journal_abbrev": "JACC Heart Fail",
-      "published": "2026-10-21",
-      "year": 2026,
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "article_type": "Review",
-      "topics": [
-        "pharmacotherapy",
-        "catheter-surgery",
-        "transplant",
-        "fibrosis",
-        "fald",
-        "risk-outcomes"
-      ],
-      "topic_labels": [
-        "Pharmacotherapy",
-        "Catheter & surgical interventions",
-        "Transplant & advanced failure",
-        "Fibrosis & fibroblast activation",
-        "Fontan-associated liver disease",
-        "Risk stratification & outcomes"
-      ],
-      "research_links": [
-        {
-          "id": "fald",
-          "label": "Fontan-associated liver disease",
-          "priority": 5,
-          "score": 15,
-          "matched_terms": [
-            "liver",
-            "hepatic",
-            "cirrhosis",
-            "portal hypertension",
-            "elastography"
-          ],
-          "teaser": "Relevant to the extracardiac component of SAFER-Fontan, which tracks hepatic function and liver stiffness and studies heart-liver fibrotic coupling.",
-          "detail": "SAFER-Fontan includes hepatic phenotyping with MELD-XI and liver elastography, while its fibrosis work also examines organ-specific fibrotic activity. FALD literature is therefore useful for linking systemic venous congestion and low-flow physiology to end-organ disease and for evaluating whether hemodynamic improvement could translate into hepatic benefit."
-        },
-        {
-          "id": "fibrosis",
-          "label": "Myocardial fibrosis & FAPI-PET",
-          "priority": 6,
-          "score": 6,
-          "matched_terms": [
-            "fibrosis"
-          ],
-          "teaser": "Relevant to SAFER-Fontan's fibrosis programme combining CMR tissue characterization, collagen-turnover biomarkers and FAPI-PET in a substudy.",
-          "detail": "SAFER-Fontan investigates myocardial fibrosis using native T1, extracellular volume and LGE, alongside circulating collagen-turnover markers and FAPI-PET in a selected substudy. Papers on active fibroblast biology, diffuse fibrosis, replacement scar or fibrosis biomarkers can directly inform mechanistic hypotheses and interpretation of treatment-related remodeling."
-        },
-        {
-          "id": "clinical-outcomes",
-          "label": "Clinical worsening & patient-reported outcomes",
-          "priority": 4,
-          "score": 4,
-          "matched_terms": [
-            "transplant"
-          ],
-          "teaser": "Helps connect mechanistic changes in SAFER-Fontan to outcomes that matter clinically: worsening events, symptoms, function and quality of life.",
-          "detail": "SAFER-Fontan includes clinical worsening events and patient-reported outcomes alongside deep physiological phenotyping. Outcome studies are therefore useful for deciding which mechanistic changes are likely to be clinically meaningful and for placing trial participants within the broader risk spectrum of adults with a Fontan circulation."
-        }
-      ],
-      "research_teaser": "Relevant to the extracardiac component of SAFER-Fontan, which tracks hepatic function and liver stiffness and studies heart-liver fibrotic coupling.",
-      "research_detail": "SAFER-Fontan includes hepatic phenotyping with MELD-XI and liver elastography, while its fibrosis work also examines organ-specific fibrotic activity. FALD literature is therefore useful for linking systemic venous congestion and low-flow physiology to end-organ disease and for evaluating whether hemodynamic improvement could translate into hepatic benefit.\n\nSAFER-Fontan investigates myocardial fibrosis using native T1, extracellular volume and LGE, alongside circulating collagen-turnover markers and FAPI-PET in a selected substudy. Papers on active fibroblast biology, diffuse fibrosis, replacement scar or fibrosis biomarkers can directly inform mechanistic hypotheses and interpretation of treatment-related remodeling.",
-      "relevance_score": 85,
-      "high_priority": true,
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42909430/",
-      "publisher_url": "https://doi.org/10.1016/j.jchf.2026.103433",
-      "full_text_url": "",
-      "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -16713,7 +16869,7 @@
       "publisher_url": "https://doi.org/10.3389/fcvm.2026.1937933",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13732767/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -16918,11 +17074,94 @@
       "publisher_url": "https://doi.org/10.1016/j.healun.2026.10.010",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
       ]
+    },
+    {
+      "id": "pmid-43151716",
+      "source": "PubMed",
+      "pmid": "43151716",
+      "pmcid": "PMC13843364",
+      "doi": "10.1016/j.ijcchd.2026.100720",
+      "pii": "S2666-6685(26)00069-8",
+      "title": "Beyond the liver: Fontan-Associated Liver Disease score as a predictor of adverse cardiac events and all-cause mortality.",
+      "abstract": "Background: Routine surveillance for Fontan-associated liver disease (FALD), including hepatic imaging and laboratory studies, is standard care for adolescents and adults with Fontan circulation. However, the prognostic value of these findings for predicting adverse outcomes remains uncertain. Methods: We retrospectively reviewed 368 patients with Fontan circulation who underwent hepatic imaging between 2010 and 2023 and linked their records to state death certificates. A FALD severity score was developed based on imaging and laboratory findings obtained from clinical practice. Associations between FALD severity score, categorized as mild, moderate or severe, and the outcome of transplantation or all-cause mortality were assessed. Results: Median age at initial hepatic imaging encounter was 20.6 years; 54.6% were male, 54.1% had a systemic left ventricle, and 17.1% had heterotaxy. FALD score was severe in 35.6%, moderate in 43.8%, and mild in 20.6%. Transplant and all-cause mortality increased with increasing FALD score: mild (1.3% transplant, 2.6% mortality), moderate (6.8%, 9.9%), and severe (16.8%, 20.6%; p < 0.001 for both outcomes). Laboratory abnormalities were present in 78.6% of those with severe FALD and were independently associated with adverse outcomes. Ten-year overall survival was 96.5%, 87.5%, and 66.2% for patients with mild, moderate and severe FALD, respectively, while corresponding transplant-free survival was 93.9%, 78.8%, and 52.9%, respectively. Conclusions: FALD severity score, derived from routine clinical imaging and laboratory results, effectively risk-stratifies Fontan patients for transplant-free survival and all-cause mortality, and offers a clinically accessible and practical framework to guide management and inform timely referral for advanced therapies.",
+      "authors": [
+        "Westrick M",
+        "Ivey LC",
+        "Raskind-Hood CL",
+        "Rodriguez FH",
+        "Kallem M",
+        "Ford R",
+        "Romero R",
+        "Sheets RO",
+        "Guo Y",
+        "Sarker A",
+        "Book WM"
+      ],
+      "journal": "International journal of cardiology. Congenital heart disease",
+      "journal_abbrev": "Int J Cardiol Congenit Heart Dis",
+      "published": "2026-10-19",
+      "year": 2026,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Original research",
+      "topics": [
+        "transplant",
+        "fald",
+        "risk-outcomes",
+        "pediatric",
+        "methods"
+      ],
+      "topic_labels": [
+        "Transplant & advanced failure",
+        "Fontan-associated liver disease",
+        "Risk stratification & outcomes",
+        "Pediatric & transition",
+        "Methods, reference ranges & measurement"
+      ],
+      "research_links": [
+        {
+          "id": "fald",
+          "label": "Fontan-associated liver disease",
+          "priority": 5,
+          "score": 15,
+          "matched_terms": [
+            "fontan-associated liver",
+            "fald",
+            "liver",
+            "hepatic"
+          ],
+          "teaser": "Relevant to the extracardiac component of SAFER-Fontan, which tracks hepatic function and liver stiffness and studies heart-liver fibrotic coupling.",
+          "detail": "SAFER-Fontan includes hepatic phenotyping with MELD-XI and liver elastography, while its fibrosis work also examines organ-specific fibrotic activity. FALD literature is therefore useful for linking systemic venous congestion and low-flow physiology to end-organ disease and for evaluating whether hemodynamic improvement could translate into hepatic benefit."
+        },
+        {
+          "id": "clinical-outcomes",
+          "label": "Clinical worsening & patient-reported outcomes",
+          "priority": 4,
+          "score": 12,
+          "matched_terms": [
+            "transplant",
+            "death",
+            "mortality"
+          ],
+          "teaser": "Helps connect mechanistic changes in SAFER-Fontan to outcomes that matter clinically: worsening events, symptoms, function and quality of life.",
+          "detail": "SAFER-Fontan includes clinical worsening events and patient-reported outcomes alongside deep physiological phenotyping. Outcome studies are therefore useful for deciding which mechanistic changes are likely to be clinically meaningful and for placing trial participants within the broader risk spectrum of adults with a Fontan circulation."
+        }
+      ],
+      "research_teaser": "Relevant to the extracardiac component of SAFER-Fontan, which tracks hepatic function and liver stiffness and studies heart-liver fibrotic coupling.",
+      "research_detail": "SAFER-Fontan includes hepatic phenotyping with MELD-XI and liver elastography, while its fibrosis work also examines organ-specific fibrotic activity. FALD literature is therefore useful for linking systemic venous congestion and low-flow physiology to end-organ disease and for evaluating whether hemodynamic improvement could translate into hepatic benefit.\n\nSAFER-Fontan includes clinical worsening events and patient-reported outcomes alongside deep physiological phenotyping. Outcome studies are therefore useful for deciding which mechanistic changes are likely to be clinically meaningful and for placing trial participants within the broader risk spectrum of adults with a Fontan circulation.",
+      "relevance_score": 88,
+      "high_priority": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43151716/",
+      "publisher_url": "https://doi.org/10.1016/j.ijcchd.2026.100720",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13843364/",
+      "has_full_text": true,
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "pmid-42914740",
@@ -16984,7 +17223,7 @@
       "publisher_url": "https://doi.org/10.1016/j.thromres.2026.109893",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -17306,7 +17545,7 @@
       "publisher_url": "https://doi.org/10.1007/s00246-026-04513-8",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -17553,7 +17792,7 @@
       "publisher_url": "https://doi.org/10.1177/21501351261491199",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -17649,7 +17888,7 @@
       "publisher_url": "https://doi.org/10.1017/S1047951126124457",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -17866,7 +18105,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jtcvs.2026.09.005",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -17962,7 +18201,7 @@
       "publisher_url": "https://doi.org/10.1007/s00246-026-04508-5",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -18015,7 +18254,7 @@
       "publisher_url": "https://doi.org/10.1016/j.xjtc.2026.102658",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13839403/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -18105,7 +18344,7 @@
       "publisher_url": "https://doi.org/10.1253/circrep.CR-26-0064",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13747981/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -18236,7 +18475,7 @@
       "publisher_url": "https://doi.org/10.1016/j.ejrad.2026.113293",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z",
+      "retrieved_at": "2026-12-08T21:57:32Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -18445,7 +18684,7 @@
       "publisher_url": "https://doi.org/10.1093/ehjcr/ytag733",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13696955/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "pmid-42841827",
@@ -18648,7 +18887,7 @@
       "publisher_url": "https://doi.org/10.7759/cureus.117526",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13735390/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "pmid-42838369",
@@ -18816,7 +19055,7 @@
       "publisher_url": "https://doi.org/10.1016/j.ijcchd.2026.100719",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13717882/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "epmc-pmc-PMC13717882",
@@ -19015,7 +19254,7 @@
       "publisher_url": "https://doi.org/10.1111/micc.70092",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "doi-10.1016/j.cjcpc.2026.04.003",
@@ -19951,7 +20190,7 @@
       "publisher_url": "https://pubmed.ncbi.nlm.nih.gov/42987930/",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "doi-10.1016/j.cjca.2026.07.279",
@@ -20853,7 +21092,7 @@
       "publisher_url": "https://doi.org/10.1016/j.ijcchd.2026.100716",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13717887/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "epmc-pmc-PMC13717887",
@@ -21052,7 +21291,7 @@
       "publisher_url": "https://doi.org/10.47487/apcyccv.v7i3.613",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13738446/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "pmid-42991724",
@@ -21112,7 +21351,7 @@
       "publisher_url": "https://doi.org/10.47487/apcyccv.v7i3.607",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13738454/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "doi-10.1186/s13741-026-00746-6",
@@ -21255,7 +21494,7 @@
       "publisher_url": "https://doi.org/10.1053/j.jvca.2026.09.044",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "pmid-42788304",
@@ -24912,7 +25151,7 @@
       "publisher_url": "https://doi.org/10.1016/j.cld.2026.07.006",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "pmid-42830748",
@@ -26119,7 +26358,7 @@
       "publisher_url": "https://doi.org/10.1253/circrep.CR-25-0343",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13649537/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "doi-10.47144/phj.v59i4.3819",
@@ -26479,7 +26718,7 @@
       "publisher_url": "https://doi.org/10.1016/j.ijcchd.2026.100712",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13720813/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "doi-10.47487/apcyccv.v7i3.607",
@@ -27196,7 +27435,7 @@
       "publisher_url": "https://doi.org/10.1186/s12891-026-10408-9",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779983/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "pmid-42633762",
@@ -27374,7 +27613,7 @@
       "publisher_url": "https://doi.org/10.1016/j.xjon.2026.102077",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13711209/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "pmid-42627129",
@@ -27541,7 +27780,7 @@
       "publisher_url": "https://doi.org/10.1016/j.xjon.2026.102070",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13711412/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "pmid-42627415",
@@ -28146,7 +28385,7 @@
       "publisher_url": "https://doi.org/10.1016/j.xjon.2026.102062",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13711289/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "pmid-42611859",
@@ -28496,7 +28735,7 @@
       "publisher_url": "https://doi.org/10.1093/ehjcr/ytag604",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13759967/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "pmid-42607136",
@@ -28789,6 +29028,62 @@
       "full_text_url": "",
       "has_full_text": false,
       "retrieved_at": "2026-10-12T23:01:57Z"
+    },
+    {
+      "id": "pmid-43151891",
+      "source": "PubMed",
+      "pmid": "43151891",
+      "pmcid": "PMC13843015",
+      "doi": "10.1063/5.0331592",
+      "pii": "083611",
+      "title": "Modal Complexity and Power Loss in Patient-Specific Fontan Cavopulmonary Connection Flow.",
+      "abstract": "Power loss (PL) across the total cavopulmonary connection (TCPC) varies among Fontan patients, but scalar energetic metrics cannot describe how unsteady flow structures organize within the connection. We evaluated whether volume-weighted proper orthogonal decomposition (POD) provides structure-resolved descriptors of TCPC flow organization and whether truncated POD reconstructions preserve PL. Fifteen patient-specific TCPC anatomies were reconstructed from cardiac magnetic resonance imaging and simulated using unsteady computational fluid dynamics (CFD) with pulsatile caval inflow and clinically measured pulmonary flow splits. POD was applied to velocity snapshots from the final cardiac cycle. We quantified modal organization using the energy-capture mode count N ε and normalized Shannon entropy H . Statistical analyses enabled comparison of PL, indexed power loss ( i P L ), and POD metrics. PL was associated with broader POD spectra: PL correlated with N 0.995 ( ρ s = 0.812 , p-value=0.0002) and H ( ρ s = 0.650 , p-value=0.0108). In contrast, i P L associations were weaker and less precise, including i P L - N 0.995 ( ρ s = 0.479 , p-value=0.075) and i P L - H ( ρ s = 0.218 , p-value=0.428). PL reconstruction error decreased from a median of 1.59% at N 0.995 to below 0.01% at N 0.999 . These results show that volume-weighted POD identifies differences in TCPC fluctuation organization that are more clearly associated with PL than i P L , and that PL preservation provides a useful metric-level test for POD truncation.",
+      "authors": [
+        "Maduka M",
+        "Song O",
+        "Salargarna F",
+        "Si B",
+        "Zhang Z",
+        "Wei ZA"
+      ],
+      "journal": "Physics of fluids (Woodbury, N.Y. : 1994)",
+      "journal_abbrev": "Phys Fluids (1994)",
+      "published": "2026-08-12",
+      "year": 2026,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Original research",
+      "topics": [
+        "cmr",
+        "lymphatic"
+      ],
+      "topic_labels": [
+        "CMR & flow imaging",
+        "Lymphatic complications"
+      ],
+      "research_links": [
+        {
+          "id": "imaging-validation",
+          "label": "Imaging & measurement validation",
+          "priority": 4,
+          "score": 4,
+          "matched_terms": [
+            "cardiac magnetic resonance"
+          ],
+          "teaser": "Relevant to the trial's multimodality validation work, where invasive/minimally invasive hemodynamics are compared with CMR and echocardiographic measures.",
+          "detail": "SAFER-Fontan deliberately pairs invasive and minimally invasive pressure measurements with CMR, echocardiography and other non-invasive markers. Methodological papers on imaging, reproducibility or validation can therefore influence acquisition choices, endpoint robustness and the eventual translation of gold-standard research measurements into routine clinical follow-up."
+        }
+      ],
+      "research_teaser": "Relevant to the trial's multimodality validation work, where invasive/minimally invasive hemodynamics are compared with CMR and echocardiographic measures.",
+      "research_detail": "SAFER-Fontan deliberately pairs invasive and minimally invasive pressure measurements with CMR, echocardiography and other non-invasive markers. Methodological papers on imaging, reproducibility or validation can therefore influence acquisition choices, endpoint robustness and the eventual translation of gold-standard research measurements into routine clinical follow-up.",
+      "relevance_score": 17,
+      "high_priority": false,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43151891/",
+      "publisher_url": "https://doi.org/10.1063/5.0331592",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13843015/",
+      "has_full_text": true,
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "doi-10.1063/5.0331592",
@@ -29498,7 +29793,7 @@
       "publisher_url": "https://doi.org/10.1016/j.xjon.2026.102049",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13711206/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "pmid-42559838",
@@ -32421,7 +32716,7 @@
       "publisher_url": "https://doi.org/10.1016/j.xjon.2026.101970",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13711207/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "pmid-42498898",
@@ -33464,7 +33759,7 @@
       "publisher_url": "https://doi.org/10.1016/j.ppedcard.2026.101955",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13757570/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "pmid-42432461",
@@ -35239,7 +35534,7 @@
       "publisher_url": "https://doi.org/10.1016/j.aan.2026.05.003",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "pmid-42367139",
@@ -35868,7 +36163,7 @@
       "publisher_url": "https://doi.org/10.1016/j.xjtc.2026.102494",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13673977/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "pmid-42333660",
@@ -43622,7 +43917,7 @@
       "publisher_url": "https://doi.org/10.1016/j.cjcpc.2026.04.003",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712468/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "pmid-42158213",
@@ -48300,7 +48595,7 @@
       "publisher_url": "https://doi.org/10.1016/j.cjcpc.2026.03.002",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712457/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "pmid-42025474",
@@ -49497,7 +49792,7 @@
       "publisher_url": "https://doi.org/10.1016/j.cjcpc.2026.03.001",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712465/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-07T15:32:32Z"
+      "retrieved_at": "2026-12-08T21:57:32Z"
     },
     {
       "id": "pmid-41823493",
