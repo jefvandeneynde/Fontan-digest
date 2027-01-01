@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T02:47:49Z",
+  "generated_at": "2027-01-01T12:54:52Z",
   "query_window_start": "2026-11-02",
   "query_window_end": "2027-01-01",
-  "count": 1730,
+  "count": 1732,
   "articles": [
     {
       "id": "pmid-43242382",
@@ -47,12 +47,154 @@
       "publisher_url": "https://doi.org/10.1111/jog.70651",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
         "PubMed"
       ]
+    },
+    {
+      "id": "pmid-43263320",
+      "source": "PubMed",
+      "pmid": "43263320",
+      "pmcid": "",
+      "doi": "10.1016/j.athoracsur.2026.12.014",
+      "pii": "S0003-4975(26)01295-6",
+      "title": "Can a Viable Autologous Tissue Fontan Pathway Improve Outcomes? Single Institution 30 Year Experience.",
+      "abstract": "Background: This study evaluates long-term outcomes associated with our previously described approach to the extracardiac Fontan, utilizing viable autologous pericardium to construct the pathway. Methods: We performed a retrospective review of all Fontan operations performed at our institution using viable autologous pericardium since introduced in 1994. Transplant-free survival was verified by query of the National Death Index and Scientific Registry of Transplant Recipients. Fontan failure risk factors for the composite end point of death, transplant, or Fontan takedown were evaluated. Fontan associated complications identified in the medical record were reported as cumulative hazard rates. Results: Between 1994 and 2023, 258 extracardiac pericardial Fontan procedures were performed, with 0.8% surgical mortality (n=2), 1.2% urgent take-down (n=3), and 1.6% later conversion to a synthetic conduit (n=4). Median follow-up was 14.6 years (interquartile range, 9.6-18.0). Transplant-free survival at 10, 20, and 30 years was 92.5%, 78.5% and 67.5%, respectively. Risk factors for Fontan failure include right ventricle dominance (hazard ratio [HR], 3.6; p< 0.001) and heterotaxy (HR, 2.7; p=0.04). Of the 168 patients we continue to follow, Fontan associated complications, at 20 years, include: protein losing enteropathy (n=13, 7.9%), plastic bronchitis (n=2, 1.2%), new onset atrial arrythmias (n=6, 3.3%) and Fontan-associated liver disease (n= 57, 34.1%). Conclusions: The extracardiac pericardial Fontan offers reasonable palliation, with transplant-free survival at 30 years comparable to other contemporary strategies. The utilization of viable autologous pericardium that grows with patients may contribute to lower rates of Fontan-associated complications, potentially decreasing the need for upsizing the conduit during adulthood.",
+      "authors": [
+        "Thornhill R",
+        "Foster C",
+        "Razzouk AJ",
+        "Turbendian HK",
+        "Ghamsary M",
+        "Fortuna RS"
+      ],
+      "journal": "The Annals of thoracic surgery",
+      "journal_abbrev": "Ann Thorac Surg",
+      "published": "2026-12-31",
+      "year": 2026,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Original research",
+      "topics": [
+        "hemodynamics",
+        "catheter-surgery",
+        "transplant",
+        "fald",
+        "lymphatic",
+        "risk-outcomes",
+        "registries",
+        "methods"
+      ],
+      "topic_labels": [
+        "Hemodynamics & Fontan failure",
+        "Catheter & surgical interventions",
+        "Transplant & advanced failure",
+        "Fontan-associated liver disease",
+        "Lymphatic complications",
+        "Risk stratification & outcomes",
+        "Registries & epidemiology",
+        "Methods, reference ranges & measurement"
+      ],
+      "research_links": [
+        {
+          "id": "clinical-outcomes",
+          "label": "Clinical worsening & patient-reported outcomes",
+          "priority": 4,
+          "score": 12,
+          "matched_terms": [
+            "transplant",
+            "death",
+            "mortality"
+          ],
+          "teaser": "Helps connect mechanistic changes in SAFER-Fontan to outcomes that matter clinically: worsening events, symptoms, function and quality of life.",
+          "detail": "SAFER-Fontan includes clinical worsening events and patient-reported outcomes alongside deep physiological phenotyping. Outcome studies are therefore useful for deciding which mechanistic changes are likely to be clinically meaningful and for placing trial participants within the broader risk spectrum of adults with a Fontan circulation."
+        },
+        {
+          "id": "fald",
+          "label": "Fontan-associated liver disease",
+          "priority": 5,
+          "score": 10,
+          "matched_terms": [
+            "fontan-associated liver",
+            "liver"
+          ],
+          "teaser": "Relevant to the extracardiac component of SAFER-Fontan, which tracks hepatic function and liver stiffness and studies heart-liver fibrotic coupling.",
+          "detail": "SAFER-Fontan includes hepatic phenotyping with MELD-XI and liver elastography, while its fibrosis work also examines organ-specific fibrotic activity. FALD literature is therefore useful for linking systemic venous congestion and low-flow physiology to end-organ disease and for evaluating whether hemodynamic improvement could translate into hepatic benefit."
+        }
+      ],
+      "research_teaser": "Helps connect mechanistic changes in SAFER-Fontan to outcomes that matter clinically: worsening events, symptoms, function and quality of life.",
+      "research_detail": "SAFER-Fontan includes clinical worsening events and patient-reported outcomes alongside deep physiological phenotyping. Outcome studies are therefore useful for deciding which mechanistic changes are likely to be clinically meaningful and for placing trial participants within the broader risk spectrum of adults with a Fontan circulation.\n\nSAFER-Fontan includes hepatic phenotyping with MELD-XI and liver elastography, while its fibrosis work also examines organ-specific fibrotic activity. FALD literature is therefore useful for linking systemic venous congestion and low-flow physiology to end-organ disease and for evaluating whether hemodynamic improvement could translate into hepatic benefit.",
+      "relevance_score": 94,
+      "high_priority": true,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43263320/",
+      "publisher_url": "https://doi.org/10.1016/j.athoracsur.2026.12.014",
+      "full_text_url": "",
+      "has_full_text": false,
+      "retrieved_at": "2027-01-01T12:53:53Z"
+    },
+    {
+      "id": "pmid-43263609",
+      "source": "PubMed",
+      "pmid": "43263609",
+      "pmcid": "",
+      "doi": "10.1136/archdischild-2026-330473",
+      "pii": "archdischild-2026-330473",
+      "title": "Bone mineral density in patients with a Fontan circulation: a systematic review and meta-analysis.",
+      "abstract": "Objective: This systematic review and meta-analysis aims to evaluate the bone mineral density (BMD) of children and young people with a Fontan circulation. Methods: A literature review was undertaken in line with Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines. Studies evaluating the BMD of patients with a Fontan circulation were included. Outcomes included BMD at various anatomical locations as measured using dual energy X-ray absorptiometry (DXA) or peripheral quantitative CT (pQCT) and strength-strain index assessed by pQCT. Meta-analysis of BMD Z scores was then performed. Results: Seven studies were included with a total of 293 patients with a Fontan circulation. Four studies met criteria for inclusion in the meta-analysis. BMD Z scores as measured by DXA were reduced in all four anatomical areas measured. Hip BMD Z score: -0.69 (95% CI -0.95 to -0.43). Whole body less head BMD Z score: -0.60 (95% CI -0.97 to -0.23). Whole spine BMD Z score: -0.72 (95% CI -1.13 to -0.31). Lumbar spine BMD Z score: -0.79 (95% CI -0.90 to -0.68). These results suggest BMD is reduced in patients with a Fontan circulation when compared with age-matched and sex-matched healthy population normative reference data (Z=-0.60 to -0.79), but not to levels indicative of clinically significant bone mineral deficiency. Conclusions: Patients with a Fontan circulation exhibit lower BMD scores when compared with their age-matched and sex-matched healthy peers. Prospero Registration Number: CRD420251137005.",
+      "authors": [
+        "Munn-Bookless K",
+        "Kendall ISA",
+        "Dempster M",
+        "Casey F"
+      ],
+      "journal": "Archives of disease in childhood",
+      "journal_abbrev": "Arch Dis Child",
+      "published": "2026-12-31",
+      "year": 2026,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Systematic review",
+      "topics": [
+        "echocardiography",
+        "lymphatic",
+        "risk-outcomes",
+        "pediatric",
+        "methods"
+      ],
+      "topic_labels": [
+        "Echocardiography & strain",
+        "Lymphatic complications",
+        "Risk stratification & outcomes",
+        "Pediatric & transition",
+        "Methods, reference ranges & measurement"
+      ],
+      "research_links": [
+        {
+          "id": "imaging-validation",
+          "label": "Imaging & measurement validation",
+          "priority": 4,
+          "score": 4,
+          "matched_terms": [
+            "strain"
+          ],
+          "teaser": "Relevant to the trial's multimodality validation work, where invasive/minimally invasive hemodynamics are compared with CMR and echocardiographic measures.",
+          "detail": "SAFER-Fontan deliberately pairs invasive and minimally invasive pressure measurements with CMR, echocardiography and other non-invasive markers. Methodological papers on imaging, reproducibility or validation can therefore influence acquisition choices, endpoint robustness and the eventual translation of gold-standard research measurements into routine clinical follow-up."
+        }
+      ],
+      "research_teaser": "Relevant to the trial's multimodality validation work, where invasive/minimally invasive hemodynamics are compared with CMR and echocardiographic measures.",
+      "research_detail": "SAFER-Fontan deliberately pairs invasive and minimally invasive pressure measurements with CMR, echocardiography and other non-invasive markers. Methodological papers on imaging, reproducibility or validation can therefore influence acquisition choices, endpoint robustness and the eventual translation of gold-standard research measurements into routine clinical follow-up.",
+      "relevance_score": 29,
+      "high_priority": false,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43263609/",
+      "publisher_url": "https://doi.org/10.1136/archdischild-2026-330473",
+      "full_text_url": "",
+      "has_full_text": false,
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43250930",
@@ -164,7 +306,7 @@
       "publisher_url": "https://doi.org/10.1016/j.ahj.2026.107709",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -320,7 +462,7 @@
       "publisher_url": "https://doi.org/10.1016/j.ahj.2026.107708",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "doi-10.7759/cureus.121727",
@@ -494,7 +636,7 @@
       "publisher_url": "https://doi.org/10.3791/75020",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -552,7 +694,7 @@
       "publisher_url": "https://doi.org/10.57187/5591",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -655,7 +797,7 @@
       "publisher_url": "https://doi.org/10.1161/CIRCHEARTFAILURE.126.014266",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -887,7 +1029,7 @@
       "publisher_url": "https://doi.org/10.1177/21501351261501162",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -987,7 +1129,7 @@
       "publisher_url": "https://doi.org/10.7759/cureus.121555",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13894136/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -1206,7 +1348,7 @@
       "publisher_url": "https://pubmed.ncbi.nlm.nih.gov/43210663/",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -1284,7 +1426,7 @@
       "publisher_url": "https://pubmed.ncbi.nlm.nih.gov/43210661/",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -1367,7 +1509,7 @@
       "publisher_url": "https://doi.org/10.1002/1545-5017.70958",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -1468,7 +1610,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111816",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -1528,7 +1670,7 @@
       "publisher_url": "https://doi.org/10.1097/CRD.0000000000001570",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43202736",
@@ -1625,7 +1767,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111631",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13897617/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -1721,7 +1863,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111547",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13898028/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -1798,7 +1940,7 @@
       "publisher_url": "https://doi.org/10.1007/s00246-026-04599-0",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -1882,7 +2024,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111350",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13898011/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -1956,7 +2098,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111208",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13898022/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -2105,7 +2247,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111400",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13898016/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -2181,7 +2323,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111355",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13898024/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -2249,7 +2391,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111516",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13898012/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -2320,7 +2462,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110735",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13897626/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -2395,7 +2537,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111397",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13897603/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -2465,7 +2607,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111259",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13898013/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -2520,7 +2662,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111648",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13898015/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -2584,7 +2726,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111760",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13898287/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -2653,7 +2795,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111157",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13898027/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -2729,7 +2871,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111758",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13898290/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -2772,7 +2914,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111354",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13898010/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -2809,7 +2951,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111385",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13898009/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -2876,7 +3018,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jjcc.2026.11.012",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -2921,7 +3063,7 @@
       "publisher_url": "https://europepmc.org/article/PMC/PMC13865810",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13865810/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-31T21:54:11Z"
+      "retrieved_at": "2027-01-01T02:47:47Z"
     },
     {
       "id": "epmc-pmc-PMC13865810",
@@ -2962,7 +3104,7 @@
       "publisher_url": "https://europepmc.org/article/PMC/PMC13865810",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13865810/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:47Z"
+      "retrieved_at": "2027-01-01T12:54:50Z"
     },
     {
       "id": "pmid-43186854",
@@ -3049,7 +3191,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jhepr.2026.102132",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -3139,7 +3281,7 @@
       "publisher_url": "https://doi.org/10.1007/s00540-026-03978-4",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43189982",
@@ -3183,7 +3325,7 @@
       "publisher_url": "https://doi.org/10.5863/JPPT-26-00008",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13866598/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -3226,7 +3368,7 @@
       "publisher_url": "https://doi.org/10.1002/deo2.70487",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13870621/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -3407,7 +3549,7 @@
       "publisher_url": "https://doi.org/10.1038/s41390-026-05726-6",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -3508,7 +3650,7 @@
       "publisher_url": "https://doi.org/10.1007/s00246-026-04596-3",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -3603,7 +3745,7 @@
       "publisher_url": "https://doi.org/10.1161/CIRCIMAGING.126.020004",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -3717,7 +3859,7 @@
       "publisher_url": "https://doi.org/10.3389/fped.2026.2053076",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13900011/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -3914,7 +4056,7 @@
       "publisher_url": "https://doi.org/10.1093/ejhf/xuag358",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -3973,7 +4115,7 @@
       "publisher_url": "https://doi.org/10.1073/pnas.2627945123",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13875203/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43147248",
@@ -4020,7 +4162,7 @@
       "publisher_url": "https://doi.org/10.1007/s00247-026-06835-4",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -4100,7 +4242,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111817",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -4147,7 +4289,7 @@
       "publisher_url": "https://doi.org/10.1093/europace/euag347",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -4279,7 +4421,7 @@
       "publisher_url": "https://doi.org/10.1177/21501351261503913",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -4434,7 +4576,7 @@
       "publisher_url": "https://doi.org/10.1093/icvts/ivag299",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863395/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -4483,7 +4625,7 @@
       "publisher_url": "https://doi.org/10.1093/europace/euag353",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13899125/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -4581,7 +4723,7 @@
       "publisher_url": "https://doi.org/10.1007/s00246-026-04590-9",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -4655,7 +4797,7 @@
       "publisher_url": "https://doi.org/10.1007/s00246-026-04571-y",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -6260,7 +6402,7 @@
       "publisher_url": "https://doi.org/10.1007/s00261-026-05898-z",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -6361,7 +6503,7 @@
       "publisher_url": "https://doi.org/10.3389/fcvm.2026.2021566",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13864782/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -6428,7 +6570,7 @@
       "publisher_url": "https://doi.org/10.3389/fcvm.2026.1836861",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13865810/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -6491,7 +6633,7 @@
       "publisher_url": "https://doi.org/10.31083/RCM54913",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13918441/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -6680,7 +6822,7 @@
       "publisher_url": "https://doi.org/10.1007/s11886-026-02461-6",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -6943,7 +7085,7 @@
       "publisher_url": "https://doi.org/10.1017/S1047951126125001",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -7019,7 +7161,7 @@
       "publisher_url": "https://doi.org/10.1016/j.ijcrp.2026.200737",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13850598/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -7110,7 +7252,7 @@
       "publisher_url": "https://doi.org/10.1017/S1047951126124974",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -7181,7 +7323,7 @@
       "publisher_url": "https://doi.org/10.1093/ehjacc/zuag147",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -7235,7 +7377,7 @@
       "publisher_url": "https://doi.org/10.1017/S1047951126124366",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -7342,7 +7484,7 @@
       "publisher_url": "https://doi.org/10.1016/j.athoracsur.2026.11.002",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -7493,7 +7635,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111360",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13825623/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43157217",
@@ -7553,7 +7695,7 @@
       "publisher_url": "https://doi.org/10.3389/fped.2026.1993912",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13845733/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -7658,7 +7800,7 @@
       "publisher_url": "https://doi.org/10.3389/fcvm.2026.2027854",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13841829/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -7851,7 +7993,7 @@
       "publisher_url": "https://doi.org/10.1016/j.radcr.2026.10.057",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13815363/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -8118,7 +8260,7 @@
       "publisher_url": "https://doi.org/10.3390/ijms272210490",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13803178/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -8303,7 +8445,7 @@
       "publisher_url": "https://doi.org/10.1016/j.ijcchd.2026.100732",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863978/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -8401,7 +8543,7 @@
       "publisher_url": "https://doi.org/10.3389/fped.2026.1987336",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830168/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -8669,7 +8811,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111252",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -8757,7 +8899,7 @@
       "publisher_url": "https://doi.org/10.1017/S1047951126125086",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -8841,7 +8983,7 @@
       "publisher_url": "https://doi.org/10.7759/cureus.119940",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13888322/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -8907,7 +9049,7 @@
       "publisher_url": "https://europepmc.org/article/PMC/PMC13863978",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863978/",
       "has_full_text": true,
-      "retrieved_at": "2026-12-31T21:54:11Z"
+      "retrieved_at": "2027-01-01T02:47:47Z"
     },
     {
       "id": "epmc-pmc-PMC13863978",
@@ -8969,7 +9111,7 @@
       "publisher_url": "https://europepmc.org/article/PMC/PMC13863978",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863978/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:47Z"
+      "retrieved_at": "2027-01-01T12:54:50Z"
     },
     {
       "id": "doi-10.7759/cureus.119940",
@@ -9116,7 +9258,7 @@
       "publisher_url": "https://doi.org/10.1161/CIRCINTERVENTIONS.126.017083",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -9197,7 +9339,7 @@
       "publisher_url": "https://doi.org/10.1002/ccd.71014",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -9264,7 +9406,7 @@
       "publisher_url": "https://doi.org/10.1177/21501351261491186",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -9357,7 +9499,7 @@
       "publisher_url": "https://doi.org/10.1253/circj.CJ-26-0698",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -9433,7 +9575,7 @@
       "publisher_url": "https://doi.org/10.5543/tkda.2026.33670",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -9588,7 +9730,7 @@
       "publisher_url": "https://doi.org/10.1111/hepr.70241",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -9670,7 +9812,7 @@
       "publisher_url": "https://doi.org/10.1093/ehjcr/ytag851",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13797248/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -9758,7 +9900,7 @@
       "publisher_url": "https://doi.org/10.3390/diagnostics16223806",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13804592/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -9835,7 +9977,7 @@
       "publisher_url": "https://doi.org/10.4103/apc.apc_334_26",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13893162/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -9928,7 +10070,7 @@
       "publisher_url": "https://doi.org/10.1007/s00246-026-04556-x",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -10053,7 +10195,7 @@
       "publisher_url": "https://doi.org/10.1016/j.athoracsur.2026.10.036",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -10136,7 +10278,7 @@
       "publisher_url": "https://doi.org/10.3389/fcvm.2026.2000991",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13812355/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -10280,7 +10422,7 @@
       "publisher_url": "https://doi.org/10.1016/j.athoracsur.2026.10.043",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -10369,7 +10511,7 @@
       "publisher_url": "https://doi.org/10.1007/s00246-026-04512-9",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -10451,7 +10593,7 @@
       "publisher_url": "https://doi.org/10.1007/s00330-026-13048-8",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -10635,7 +10777,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111115",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13898035/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -10693,7 +10835,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111217",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -10795,7 +10937,7 @@
       "publisher_url": "https://doi.org/10.1016/j.ijcchd.2026.100725",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13835348/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -10887,7 +11029,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110614",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779441/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018214",
@@ -10980,7 +11122,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110749",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13778880/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018215",
@@ -11054,7 +11196,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110837",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779125/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018224",
@@ -11148,7 +11290,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110757",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13778879/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018219",
@@ -11227,7 +11369,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111010",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779113/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018201",
@@ -11316,7 +11458,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110342",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779450/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018191",
@@ -11392,7 +11534,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110656",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779456/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43012893",
@@ -11451,7 +11593,7 @@
       "publisher_url": "https://doi.org/10.1007/s00246-026-04550-3",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Crossref",
         "Europe PMC",
@@ -11530,7 +11672,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110763",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13778883/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018190",
@@ -11596,7 +11738,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110523",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779444/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018223",
@@ -11675,7 +11817,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110216",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779462/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018221",
@@ -11743,7 +11885,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110858",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779128/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018197",
@@ -11824,7 +11966,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110215",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779463/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018198",
@@ -11899,7 +12041,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110755",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779129/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018216",
@@ -11977,7 +12119,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110658",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779126/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018211",
@@ -12042,7 +12184,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111150",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779130/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018183",
@@ -12112,7 +12254,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110202",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779439/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018222",
@@ -12177,7 +12319,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110657",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779121/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018212",
@@ -12238,7 +12380,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110651",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13778885/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018193",
@@ -12301,7 +12443,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110836",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779124/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018188",
@@ -12371,7 +12513,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110569",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779465/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018192",
@@ -12432,7 +12574,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.109519",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779464/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018184",
@@ -12492,7 +12634,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110450",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779442/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018209",
@@ -12551,7 +12693,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110669",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779122/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018196",
@@ -12615,7 +12757,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110847",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779131/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018205",
@@ -12674,7 +12816,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110190",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779449/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018200",
@@ -12721,7 +12863,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110630",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779452/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018218",
@@ -12774,7 +12916,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110403",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779460/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018220",
@@ -12835,7 +12977,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110529",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779455/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018186",
@@ -12897,7 +13039,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110633",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779448/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018199",
@@ -12943,7 +13085,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110667",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779451/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018194",
@@ -12994,7 +13136,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.109930",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13778887/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018185",
@@ -13052,7 +13194,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110734",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13778877/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018210",
@@ -13095,7 +13237,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110189",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779454/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018203",
@@ -13142,7 +13284,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.109998",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779459/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018207",
@@ -13187,7 +13329,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111012",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779119/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018189",
@@ -13230,7 +13372,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110884",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779115/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018213",
@@ -13272,7 +13414,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110527",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779458/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018187",
@@ -13315,7 +13457,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.110997",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779123/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018204",
@@ -13357,7 +13499,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111088",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779112/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018217",
@@ -13390,7 +13532,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.111148",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779114/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43018206",
@@ -13425,7 +13567,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jaccas.2026.109884",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779446/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43140877",
@@ -13516,7 +13658,7 @@
       "publisher_url": "https://doi.org/10.1016/j.ijcchd.2026.100727",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13834714/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -13582,7 +13724,7 @@
       "publisher_url": "https://doi.org/10.1007/s12194-026-01162-7",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -13660,7 +13802,7 @@
       "publisher_url": "https://doi.org/10.1016/j.athoracsur.2026.10.026",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -13805,7 +13947,7 @@
       "publisher_url": "https://doi.org/10.1093/ehjopen/oeag196",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13870706/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -13871,7 +14013,7 @@
       "publisher_url": "https://doi.org/10.1007/s10439-026-04413-1",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -13914,7 +14056,7 @@
       "publisher_url": "https://doi.org/10.1016/j.athoracsur.2026.10.024",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -14009,7 +14151,7 @@
       "publisher_url": "https://doi.org/10.3390/children13111533",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13801274/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -14084,7 +14226,7 @@
       "publisher_url": "https://doi.org/10.1053/j.jvca.2026.10.055",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -14154,7 +14296,7 @@
       "publisher_url": "https://doi.org/10.3390/jcdd13110568",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13804291/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -14315,7 +14457,7 @@
       "publisher_url": "https://doi.org/10.1007/s00246-026-04544-1",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -14401,7 +14543,7 @@
       "publisher_url": "https://doi.org/10.1016/j.healun.2025.12.020",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -14492,7 +14634,7 @@
       "publisher_url": "https://doi.org/10.3389/fcvm.2026.1965722",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13774370/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -17204,7 +17346,7 @@
       "publisher_url": "https://doi.org/10.1007/s00246-026-04527-2",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z",
+      "retrieved_at": "2027-01-01T12:53:53Z",
       "source_coverage": [
         "Europe PMC",
         "PubMed"
@@ -17751,7 +17893,7 @@
       "publisher_url": "https://doi.org/10.1093/ejcts/ezag236",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43171617",
@@ -17824,7 +17966,7 @@
       "publisher_url": "https://doi.org/10.36660/abc.20260497",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13843538/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "doi-10.1016/j.jaccas.2026.110342",
@@ -20078,7 +20220,7 @@
       "publisher_url": "https://doi.org/10.4103/jcecho.jcecho_40_26",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13819597/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-42983660",
@@ -20130,7 +20272,7 @@
       "publisher_url": "https://doi.org/10.1186/s10020-026-01686-z",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13737843/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-42955288",
@@ -20294,7 +20436,7 @@
       "publisher_url": "https://doi.org/10.3389/fcvm.2026.1877717",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13755838/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-42955295",
@@ -20932,7 +21074,7 @@
       "publisher_url": "https://doi.org/10.3390/diagnostics16213512",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13761829/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "doi-10.3390/diagnostics16213512",
@@ -21101,7 +21243,7 @@
       "publisher_url": "https://doi.org/10.3389/frtra.2026.1999444",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13748961/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "doi-10.1093/eurheartj/ehag785.2486",
@@ -21923,7 +22065,7 @@
       "publisher_url": "https://doi.org/10.4103/heartviews.heartviews_8_26",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13781254/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-42933548",
@@ -22785,7 +22927,7 @@
       "publisher_url": "https://doi.org/10.3389/fcvm.2026.1937933",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13732767/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "doi-10.3389/fcvm.2026.1937933",
@@ -23073,7 +23215,7 @@
       "publisher_url": "https://doi.org/10.1016/j.ijcchd.2026.100720",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13843364/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-42914740",
@@ -24162,7 +24304,7 @@
       "publisher_url": "https://doi.org/10.1016/j.xjtc.2026.102658",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13839403/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43010985",
@@ -24248,7 +24390,7 @@
       "publisher_url": "https://doi.org/10.1253/circrep.CR-26-0064",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13747981/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "doi-10.1186/s13019-026-04700-x",
@@ -24783,7 +24925,7 @@
       "publisher_url": "https://doi.org/10.7759/cureus.117526",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13735390/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-42838369",
@@ -26086,7 +26228,7 @@
       "publisher_url": "https://pubmed.ncbi.nlm.nih.gov/42987930/",
       "full_text_url": "",
       "has_full_text": false,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "doi-10.1016/j.cjca.2026.07.279",
@@ -27187,7 +27329,7 @@
       "publisher_url": "https://doi.org/10.47487/apcyccv.v7i3.613",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13738446/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-42991724",
@@ -27247,7 +27389,7 @@
       "publisher_url": "https://doi.org/10.47487/apcyccv.v7i3.607",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13738454/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-43194181",
@@ -27296,7 +27438,7 @@
       "publisher_url": "https://doi.org/10.1186/s13741-026-00746-6",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13876119/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "doi-10.1186/s13741-026-00746-6",
@@ -27729,7 +27871,7 @@
       "publisher_url": "https://doi.org/10.1016/j.jhlto.2026.100695",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13853010/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-42779286",
@@ -27940,7 +28082,7 @@
       "publisher_url": "https://doi.org/10.1186/s12957-026-04598-8",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13857261/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-42776237",
@@ -28596,7 +28738,7 @@
       "publisher_url": "https://doi.org/10.2344/25-0018",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13588087/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "doi-10.1111/jgh.70755",
@@ -33614,7 +33756,7 @@
       "publisher_url": "https://doi.org/10.1186/s12891-026-10408-9",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779983/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-42633762",
@@ -34915,7 +35057,7 @@
       "publisher_url": "https://doi.org/10.1093/ehjcr/ytag604",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13759967/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-42607136",
@@ -35263,7 +35405,7 @@
       "publisher_url": "https://doi.org/10.1063/5.0331592",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13843015/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "doi-10.1063/5.0331592",
@@ -39939,7 +40081,7 @@
       "publisher_url": "https://doi.org/10.1016/j.ppedcard.2026.101955",
       "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13757570/",
       "has_full_text": true,
-      "retrieved_at": "2027-01-01T02:47:25Z"
+      "retrieved_at": "2027-01-01T12:53:53Z"
     },
     {
       "id": "pmid-42432461",
