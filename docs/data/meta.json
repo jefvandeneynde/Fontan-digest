@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T21:54:13Z",
-  "count": 1729,
+  "generated_at": "2027-01-01T02:47:49Z",
+  "count": 1730,
   "source": "PubMed + Europe PMC + Crossref",
   "programme": "SAFER-Fontan",
   "query": "(\"Fontan Procedure\"[Mesh] OR Fontan[Title/Abstract] OR \"Fontan circulation\"[Title/Abstract] OR \"Fontan physiology\"[Title/Abstract] OR \"total cavopulmonary connection\"[Title/Abstract] OR TCPC[Title/Abstract])",
